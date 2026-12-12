@@ -28,12 +28,11 @@ can be found here: https://github.com/liesel-devs/ptm-supplement
 
 ## Installation
 
-Requires Python 3.13. Until the required optimization/VI APIs are released, install
-Liesel's `vi-modernization` branch alongside this library:
+Requires Python 3.13 and Git. The command installs the Liesel version needed for
+variational inference automatically.
 
 ```bash
-pip install "liesel @ git+https://github.com/liesel-devs/liesel.git@vi-modernization" \
-  "git+https://github.com/liesel-devs/liesel-ptm.git@main"
+pip install "git+https://github.com/liesel-devs/liesel-ptm.git@main"
 ```
 
 For a checkout, `uv sync --locked --group dev` installs the tested environment.
