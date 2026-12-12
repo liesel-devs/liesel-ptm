@@ -715,8 +715,8 @@ wheels = [
 
 [[package]]
 name = "liesel"
-version = "0.6.0.dev0+optim.1"
-source = { git = "https://github.com/liesel-devs/liesel.git?branch=vi-modernization#503631cd3b020a149862fed21bd029c32856802e" }
+version = "0.7.0.dev1"
+source = { git = "https://github.com/liesel-devs/liesel.git?rev=v0.7.0-dev1#b0e1b1c0491bebf8c383ae78447bc54571a0fbf6" }
 dependencies = [
     { name = "arviz" },
     { name = "blackjax" },
@@ -793,7 +793,7 @@ docs = [
 requires-dist = [
     { name = "interpax", specifier = ">=0.3.14" },
     { name = "jax", specifier = ">=0.8.0" },
-    { name = "liesel", git = "https://github.com/liesel-devs/liesel.git?branch=vi-modernization" },
+    { name = "liesel", git = "https://github.com/liesel-devs/liesel.git?rev=v0.7.0-dev1" },
     { name = "liesel-gam", specifier = ">=0.2.4" },
     { name = "numpy", specifier = ">=2.0" },
     { name = "pandas", specifier = ">=2.2.3" },
